@@ -1,13 +1,13 @@
-_**Raj Hemendrabhai Patel (p2626408)**_
+* _**Raj Hemendrabhai Patel (p2626408)**_
 
-****_* My role is the developer._****
+* **My role is the developer.**
 
-**_*** Tasks**_**
+* **Task**
 
 Create a website that is going to display information (college, courses). Also, it allows selecting those courses.
 Display info about modules (Module code, Module title, Module description, and Module contents) and associated staff.
 
-**My work to do:**
+* **My work to do**
 
 Create design and structure for Home/About/Contact Us/ courses Pages
 
@@ -20,6 +20,6 @@ Creating code readable, making comments for better understanding, and following 
 Creating testing for anything within the project to make sure it's going to work in the real project.
 Work progress.
 
-Thanks
-Developer 
-Raj Patel
+**Thanks**
+> Developer
+> Raj Patel
