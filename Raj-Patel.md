@@ -4,7 +4,7 @@
 
 # * **My role is the developer.**
 
- # **Why Choose Developer role?**
+###  * **Why Choose Developer role?**
 
 * I Choose Developer role Because I am quite good at coding skill (CSS, HTML, C# )and design.
 
@@ -31,24 +31,24 @@ Creating testing for anything within the project to make sure it's going to work
 Work progress.
 
 ***
-# RoadMap:-
+# * RoadMap:-
 ![image](https://user-images.githubusercontent.com/98814047/160003641-66f88773-bdc8-4545-8149-fdfe79a3f03d.png)
 
 
 
 ***
-# Contribution and Responsibilities:
+# * Contribution and Responsibilities:
 * To Design Website
 * To Make Website attractive
 * Solve error
 * Fulfilled requirement Of analysers
 * Create new functions and classes for the system.
 ***
-# Feedback:-
+# * Feedback:-
 Given by Teammate and Tutor
 
-# References
+# * References
 
 **Thanks**
->*  Developer
-> * Raj Patel
+* Developer
+* Raj Patel
