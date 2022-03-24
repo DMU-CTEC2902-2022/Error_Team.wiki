@@ -4,7 +4,7 @@
 
 # * **My role is the developer.**
 
-## # **Why Choose Developer role?**
+ # **Why Choose Developer role?**
 
 * I Choose Developer role Because I am quite good at coding skill (CSS, HTML, C# )and design.
 
@@ -35,6 +35,15 @@ Work progress.
 
 
 ***
+# Contribution and Responsibilities:
+* To Design Website
+* To Make Website attractive
+* Solve error
+* Fulfilled requirement Of analysers
+* Create new functions and classes for the system.
+***
+# Feedback:-
+Given by Teammate and Tutor
 
 **Thanks**
 > Developer
