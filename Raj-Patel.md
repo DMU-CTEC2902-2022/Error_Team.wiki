@@ -2,6 +2,10 @@
 
 * **My role is the developer.**
 
+**Why Choose Developer role?**
+
+* I Choose Developer role Because I am quite good at coding skill (CSS, HTML, C# )and design.
+
 * **Task**
 
 Create a website that is going to display information (college, courses). Also, it allows selecting those courses.
