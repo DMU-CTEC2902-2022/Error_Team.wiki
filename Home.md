@@ -1,1 +1,2 @@
-Welcome to the Error_Team wiki!
+# Welcome to the Error_Team wiki!
+## ** Error Learning College **
