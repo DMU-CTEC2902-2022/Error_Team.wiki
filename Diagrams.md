@@ -1,1 +1,11 @@
-1
+# **1:- UI Diagram**
+# **2:- UML Diagram**
+To get a better understanding of actors, roles, actions, classes in our system.  
+<img width="471" alt="image" src="https://user-images.githubusercontent.com/92983631/160049665-bbadc4ca-5736-4b46-9976-eac831787fa5.png">
+
+# **3:- Use Case Diagram**
+Elaborates high-level functions and scope of a system  
+<img width="463" alt="use case" src="https://user-images.githubusercontent.com/92983631/160049106-ead726ba-997d-4c89-9138-cf8e0e26b17c.png">
+
+ 
+   
