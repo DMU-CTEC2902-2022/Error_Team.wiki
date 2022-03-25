@@ -1,4 +1,4 @@
-``# **Hi, I am Nabeel working as a System Analyst**
+# **Hi, I am Nabeel working as a System Analyst**
 
 ## **General Intro:**
 ### Why I Choose to work as a Coordinator??
