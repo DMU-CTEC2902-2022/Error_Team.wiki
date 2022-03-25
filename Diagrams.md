@@ -7,5 +7,8 @@ To get a better understanding of actors, roles, actions, classes in our system.
 Elaborates high-level functions and scope of a system  
 <img width="463" alt="use case" src="https://user-images.githubusercontent.com/92983631/160049106-ead726ba-997d-4c89-9138-cf8e0e26b17c.png">
 
+# **4:- ER Diagram (By Husen)**
  
+![Screenshot (8)](https://user-images.githubusercontent.com/98171707/160051945-0e49433b-23d7-4556-a409-b6657aeab64c.png)
+
    
