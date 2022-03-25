@@ -1,4 +1,6 @@
-# **1:- UI Diagram**
+# **1:- UI Diagram(By Husen)**
+![Screenshot (10)](https://user-images.githubusercontent.com/98171707/160053140-2e7c5ce0-46a4-4c84-9f74-2f985dc87cfe.png)
+
 # **2:- UML Diagram**
 To get a better understanding of actors, roles, actions, classes in our system.  
 <img width="471" alt="image" src="https://user-images.githubusercontent.com/92983631/160049665-bbadc4ca-5736-4b46-9976-eac831787fa5.png">
