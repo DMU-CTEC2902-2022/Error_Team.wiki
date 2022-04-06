@@ -17,5 +17,3 @@
 
 Developer role 
 @Raj @StapleKye
-
-# **REQUIREMENTS**
