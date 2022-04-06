@@ -1,7 +1,7 @@
 # **Hi, I am Nabeel working as a System Analyst**
 
 ## **General Intro:**
-### Why I Choose to work as a Coordinator??
+### Why Coordinator??
 
 I am good at documentation and designing the skeleton of the website.
  
