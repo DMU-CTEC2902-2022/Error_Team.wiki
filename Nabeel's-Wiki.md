@@ -25,5 +25,5 @@ Filling in as a framework examiner/Coordinator, my job is to plan the site utili
 ## **Feedback**
 
 # **References**
-![To be continue...](https://user-images.githubusercontent.com/92983631/160130934-5f7cf382-8994-47f5-9fe3-f5bd4db43b68.gif)
+
 
