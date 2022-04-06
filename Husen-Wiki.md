@@ -2,7 +2,7 @@ Welcome to Husen's Wiki:
 
 **# Intro:**
 
- Why I Choose to work as a Coordinator?
+ Why Coordinator?
 
 Progress with group website and share my skills based on UI/UX and interactive designs.
 
