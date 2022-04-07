@@ -12,5 +12,3 @@ System Developer
 * Improve and upgrade client experience and program.
 
 
-Developer role 
-@Raj @StapleKye
