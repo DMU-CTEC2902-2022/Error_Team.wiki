@@ -1,7 +1,18 @@
 # **1:- UI Diagram(By Husen)**
-![Screenshot (12)](https://user-images.githubusercontent.com/98171707/160054129-b5c329fd-7323-461f-ba2b-d322add9e177.png)
+![Screenshot (12)]<img width="947" alt="image" src="https://user-images.githubusercontent.com/98171707/163519735-300dfe12-aa7f-460d-a66b-deae0409a5ee.png">
 
-![Screenshot (10)](https://user-images.githubusercontent.com/98171707/160053140-2e7c5ce0-46a4-4c84-9f74-2f985dc87cfe.png)
+***
+
+![Screenshot (10)]<img width="952" alt="image" src="https://user-images.githubusercontent.com/98171707/163520067-28497dab-1564-4916-b4d4-1d9ffb6ef757.png">
+
+***
+
+
+<img width="958" alt="image" src="https://user-images.githubusercontent.com/98171707/163520641-88c7fe67-63cb-4706-8694-d571291be13d.png">
+
+***
+
+
 
 # **2:- UML Diagram(By Nabeel)**
 To get a better understanding of actors, roles, actions, classes in our system.  
