@@ -9,7 +9,7 @@ Result:
 ![Picture3](https://user-images.githubusercontent.com/98814047/163571837-8b03895f-6020-418d-97ee-3735b2261699.png)
 # 
 
-# faculty Testing:
+# Testing Faculty Page
 ![Picture2](https://user-images.githubusercontent.com/98814047/163571864-686b4957-d30d-4a49-a883-354761649493.png)
 
 # Output:
